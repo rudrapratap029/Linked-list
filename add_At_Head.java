@@ -48,8 +48,11 @@ public class add_At_Head {
     Node b = new Node(54);
     Node c = new Node(64);
     Node d = new Node(95);
+
+    //  define head and tail 
     ll.head = a;
     ll.tail = d;
+    //  connecting the nodes 
     a.next = b;
     b.next = c;
     c.next = d;
